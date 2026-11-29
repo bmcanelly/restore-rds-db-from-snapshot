@@ -5,6 +5,7 @@ Interactive Python script to restore RDS databases from snapshots
 ### Requirements ###
 
 - Python 3.13+
+- [uv](https://docs.astral.sh/uv/) (`make install` installs the exact versions in `uv.lock`)
 
 ### Setup ###
 ```
